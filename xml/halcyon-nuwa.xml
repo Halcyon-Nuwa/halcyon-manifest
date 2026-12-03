@@ -34,4 +34,7 @@
   <!-- Google Camera -->
   <project path="vendor/google/GoogleCamera" name="android_vendor_google_GoogleCamera" groups="pdk-cw-fs,pdk-fs" revision="seventeen" remote="Halcyon-Nuwa" />
 
+  <!-- Basic Call Recorder -->
+  <project path="vendor/bcr" name="android_vendor_bcr" groups="pdk-cw-fs,pdk-fs" revision="seventeen" remote="Halcyon-Nuwa" />
+
 </manifest>
