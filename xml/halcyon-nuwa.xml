@@ -31,4 +31,7 @@
   <project path="device/xiaomi/sm8550-common-dolby" name="android_device_xiaomi_sm8550-common-dolby" groups="pdk-cw-fs,pdk-fs" revision="seventeen" remote="Halcyon-Nuwa" />
   <project path="vendor/xiaomi/sm8550-common-dolby" name="proprietary_vendor_xiaomi_sm8550-common-dolby" groups="pdk-cw-fs,pdk-fs" revision="seventeen" remote="Halcyon-Nuwa" />
 
+  <!-- Google Camera -->
+  <project path="vendor/google/GoogleCamera" name="android_vendor_google_GoogleCamera" groups="pdk-cw-fs,pdk-fs" revision="seventeen" remote="Halcyon-Nuwa" />
+
 </manifest>
